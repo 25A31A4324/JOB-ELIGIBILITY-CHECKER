@@ -1,0 +1,48 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+
+    string name;
+    int age, backlogs;
+    float cgpa;
+
+    cout << "========== Job Eligibility Checker ==========\n";
+
+    cout << "Enter Candidate Name: ";
+    cin >> name;
+
+    cout << "Enter Age: ";
+    cin >> age;
+
+    cout << "Enter CGPA: ";
+    cin >> cgpa;
+
+    cout << "Enter Number of Backlogs: ";
+    cin >> backlogs;
+
+    cout << "\n========== Candidate Details ==========\n";
+
+    cout << "Name      : " << name << endl;
+    cout << "Age       : " << age << endl;
+    cout << "CGPA      : " << cgpa << endl;
+    cout << "Backlogs  : " << backlogs << endl;
+
+    cout << "\n========== Result ==========\n";
+
+    if(age >= 18 && age <= 30 && cgpa >= 7.0 && backlogs == 0)
+    {
+        cout << "Congratulations " << name
+             << "! You are eligible for the job.\n";
+    }
+    else
+    {
+        cout << "Sorry " << name
+             << ", you are not eligible for the job.\n";
+    }
+
+    cout << "\nThank You for Using Job Eligibility Checker!\n";
+
+    return 0;
+}
